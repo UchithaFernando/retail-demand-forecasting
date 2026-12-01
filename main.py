@@ -1,3 +1,4 @@
+# Main entry point for the retail demand forecasting pipeline
 """Run the whole pipeline from the project root:  python main.py"""
 from src.main import main
 
